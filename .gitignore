@@ -1,0 +1,13 @@
+# Sensitive artifacts
+*.pem
+*.key
+*.kdbx
+*.env
+
+# AWS CLI local config caches
+.aws/
+.terraform/
+
+# Node and Python cruft
+node_modules/
+__pycache__/
